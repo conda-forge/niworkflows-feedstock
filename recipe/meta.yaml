@@ -1,13 +1,13 @@
 {% set name = "niworkflows" %}
-{% set version = "1.14.2" %}
+{% set version = "1.15.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/niworkflows-{{ version }}.tar.gz
-  sha256: 9f72aae8610e2517078c2b937d80381410ac3d876db9a141c0c9a17416a08a60
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/niworkflows-{{ version }}.tar.gz
+  sha256: fe679e2240bfae6ed1b7bc720777b4a38cd2c1ae981f042ebccd20aac057dfa1
 
 build:
   entry_points:
